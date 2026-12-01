@@ -18,12 +18,17 @@ implemented fresh, and checked against the software that is still running.
 | [oss-server](https://github.com/osubspace/oss-server) | The zone server. Runs an existing ASSS zone directory unchanged | GPL-2.0-or-later |
 | [oss-core](https://github.com/osubspace/oss-core) | The shared half: packets, transport, map and settings formats, physics, and a conformance suite anyone can run | MIT |
 | [oss-web](https://github.com/osubspace/oss-web) | The source of [osubspace.com](https://osubspace.com) | — |
+| [oss-freeware](https://github.com/osubspace/oss-freeware) | Ready-to-run Continuum-capable builds of the client, the zone server and the bot. Downloads only, no source | Freeware (not open source) |
 
 **Downloads.** Ready-to-run builds for Windows, macOS (Apple Silicon) and Linux are on the
 releases pages of [oss-client](https://github.com/osubspace/oss-client/releases),
 [oss-server](https://github.com/osubspace/oss-server/releases) and
 [oss-core](https://github.com/osubspace/oss-core/releases), starting with 0.1.0-dev10.
-They are development pre-releases: early, changing from one build to the next, and certain
+Continuum-capable builds of the client, the zone server and the bot, which can also join
+zones that require Continuum's encryption, are on the
+[oss-freeware releases page](https://github.com/osubspace/oss-freeware/releases); they are
+freeware, not open source. All of them are development pre-releases: early, changing from
+one build to the next, and certain
 to have bugs. [osubspace.com](https://osubspace.com) lists them all in one place.
 
 **Found a bug?** Please open an issue in the repository the program came from.
