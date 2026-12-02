@@ -17,7 +17,7 @@ implemented fresh, and checked against the software that is still running.
 | [oss-client](https://github.com/osubspace/oss-client) | The game client, plus a headless bot | GPL-2.0-or-later |
 | [oss-server](https://github.com/osubspace/oss-server) | The zone server. Runs an existing ASSS zone directory unchanged | GPL-2.0-or-later |
 | [oss-core](https://github.com/osubspace/oss-core) | The shared half: packets, transport, map and settings formats, physics, and a conformance suite anyone can run | MIT |
-| [oss-web](https://github.com/osubspace/oss-web) | The source of [osubspace.com](https://osubspace.com) | — |
+| [oss-web](https://github.com/osubspace/oss-web) | The source of [osubspace.com](https://osubspace.com) | MIT |
 | [oss-freeware](https://github.com/osubspace/oss-freeware) | Ready-to-run Continuum-capable builds of the client, the zone server and the bot. Downloads only, no source | Freeware (not open source) |
 
 **Downloads.** Ready-to-run builds for Windows, macOS (Apple Silicon) and Linux are on the
